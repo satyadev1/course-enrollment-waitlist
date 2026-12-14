@@ -1,0 +1,16 @@
+package com.example.waitlist.service;
+
+public enum Outcome {
+    ENROLLED,
+    WAITLISTED,
+    DROPPED,
+    LEFT_WAITLIST,
+    ALREADY_ENROLLED,
+    ALREADY_WAITLISTED,
+    PREREQUISITE_NOT_MET,
+    UNKNOWN_LEARNER,
+    NOT_ENROLLED,
+    INVALID_REQUEST,
+    SAVED,
+    INVALID_LEARNER
+}
